@@ -22,10 +22,11 @@ The page is a placeholder for now: it shows the project name. The design comes n
    | `name` | Project name: the page heading and the browser tab title |
    | `tagline` | One line under the name, also the meta description |
    | `accentColor` | Accent colour as a hex value |
-   | `contactUrl` | An `https://` or `mailto:` link where visitors can reach you |
+   | `contact.label` | Text of the contact link |
+   | `contact.href` | An `https://` or `mailto:` link where visitors can reach you |
 
    The placeholder page uses `name` (heading and tab title) and `tagline` (meta
-   description). `accentColor` and `contactUrl` take effect with the page design.
+   description). `accentColor` and `contact` take effect with the page design.
 
 3. Build it:
 
