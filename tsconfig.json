@@ -1,0 +1,14 @@
+{
+  "extends": "@rtorcato/repo-tooling/typescript/vite-app",
+  "compilerOptions": {},
+  "include": [
+    "src/**/*",
+    "site.config.ts",
+    "reset.d.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "build"
+  ]
+}

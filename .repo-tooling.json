@@ -1,0 +1,41 @@
+{
+  "$schema": "https://docs.torcato.dev/repo-tooling/schemas/lockfile.json",
+  "version": 4,
+  "record": {
+    "config": {
+      "projectName": "comingsoon",
+      "language": "js",
+      "projectType": "react-app",
+      "typescript": {
+        "enabled": true,
+        "config": "vite-app"
+      },
+      "linting": {
+        "tool": "biome"
+      },
+      "formatting": {
+        "tool": "biome"
+      },
+      "testing": {
+        "framework": "vitest",
+        "environment": "node"
+      },
+      "gitHooks": true,
+      "commitLint": true,
+      "semanticRelease": false,
+      "securityAutomation": true,
+      "bundler": "vite",
+      "aiSetup": true
+    },
+    "writtenBy": "@rtorcato/repo-tooling@6.7.2",
+    "writtenAt": "2026-12-22T20:19:16.934Z"
+  },
+  "rules": {
+    "mcp": {
+      "recommended": []
+    },
+    "exceptions": {
+      "Dependabot": "Dependabot PRs get agent review before a merge here, so the dependabot-automerge workflow is left out on purpose."
+    }
+  }
+}
