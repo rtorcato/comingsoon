@@ -10,7 +10,8 @@
 A reusable "coming soon" page. Change one config file, build, and host the static files
 anywhere. Built with Vite, React and TypeScript.
 
-The page is a placeholder for now: it shows the project name. The design comes next.
+The page has the project name at the top, a picture beside a headline, one line of text
+and a link, and a small credit at the bottom. The picture and text stack on narrow screens.
 
 ## Use it for your project
 
@@ -19,14 +20,17 @@ The page is a placeholder for now: it shows the project name. The design comes n
 
    | Field | What it is |
    | --- | --- |
-   | `name` | Project name: the page heading and the browser tab title |
-   | `tagline` | One line under the name, also the meta description |
-   | `accentColor` | Accent colour as a hex value |
+   | `name` | Project name: the line at the top of the page and the browser tab title |
+   | `headline` | The page heading |
+   | `tagline` | One line under the headline, also the meta description |
+   | `accentColor` | Link colour as a hex value. Keep it readable on the `#f8f9fa` background |
    | `contact.label` | Text of the contact link |
    | `contact.href` | An `https://` or `mailto:` link where visitors can reach you |
+   | `image.src` | A file in [`public/`](public), without a leading slash |
+   | `image.alt` | What the picture shows, for people who can't see it |
+   | `credit` | Optional `label` and `href` for the line at the bottom. Remove it to hide the line |
 
-   The placeholder page uses `name` (heading and tab title) and `tagline` (meta
-   description). `accentColor` and `contact` take effect with the page design.
+   The picture in this repo is a placeholder: put yours in `public/` and point `image` at it.
 
 3. Build it:
 
