@@ -2,6 +2,7 @@
   "name": "comingsoon",
   "version": "0.1.0",
   "description": "A reusable coming soon page: change one config file and build.",
+  "license": "MIT",
   "type": "module",
   "packageManager": "pnpm@12.23.0",
   "private": true,
