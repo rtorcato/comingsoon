@@ -49,7 +49,7 @@ there.
 
 ## Develop
 
-Needs Node 22 or newer and pnpm.
+Needs Node 22.23.5+ (22.x), 24.22.3+ (24.x) or 26.13.1+, and pnpm.
 
 | Command | What it does |
 | --- | --- |
