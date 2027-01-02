@@ -41,3 +41,9 @@ updates:
     commit-message:
       prefix: ci
       include: scope
+    groups:
+      # CodeQL needs init and analyze on the same version; a split bump
+      # fails the Analyze job, so move every codeql-action step together.
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
